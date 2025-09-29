@@ -1,0 +1,368 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  list-style: none;
+  text-decoration: none;
+  scroll-behavior: smooth;
+}
+
+body {
+  line-height: 1.6;
+  background-color: #fff;
+  color: #333;
+}
+
+/* ---------- NAVBAR ---------- */
+nav {
+  height: 70px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.nav-1 h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000;
+}
+
+span {
+  color: #149c9e;
+}
+
+nav .nav-2 {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-2 li a {
+  font-size: 16px;
+  color: #149c9e;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-2 li a:hover {
+  border-bottom: 2px solid #149c9e;
+}
+
+.nav-2 i {
+  display: none;
+  font-size: 28px;
+  color: #149c9e;
+  cursor: pointer;
+}
+
+/* ---------- HERO SECTION ---------- */
+.main {
+  background: url("iamges/page1.jpg") center/cover no-repeat fixed;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+}
+
+.text-1 h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.text-1 p {
+  font-size: 1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+.text-box {
+  margin: 40px auto 0;
+  max-width: 800px;
+  width: 90%;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.65);
+  border: 2px solid #fff;
+  border-radius: 12px;
+}
+
+.text-box p {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.input-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.input-box input,
+.input-box button {
+  padding: 12px 15px;
+  border-radius: 6px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+}
+
+.input-box input {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  min-width: 180px;
+}
+
+.input-box input::placeholder {
+  color: #eee;
+}
+
+.input-box button {
+  background: #149c9e;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-box button:hover {
+  background: #0e7375;
+}
+
+/* ---------- FEATURED PLACES ---------- */
+.text-box-2 {
+  text-align: center;
+  margin: 60px 0 40px;
+}
+
+.text-box-2 h3 {
+  font-weight: 400;
+  color: #149c9e;
+}
+
+.text-box-2 h1 {
+  font-weight: 600;
+  font-size: 2rem;
+}
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 0 20px 60px;
+}
+
+.images img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.images img:hover {
+  transform: scale(1.05);
+}
+
+.info {
+  display: none; /* hide hardcoded labels */
+}
+
+/* ---------- SERVICES ---------- */
+.third-page {
+  background: url("iamges/services-bg.jpg") center/cover no-repeat fixed;
+  padding: 60px 20px;
+  color: #fff;
+  text-align: center;
+}
+
+.text-box-3 h2 {
+  font-weight: 400;
+}
+
+.text-box-3 h1 {
+  margin: 20px 0 40px;
+  font-weight: 600;
+  color: #000;
+  text-decoration: overline;
+}
+
+.containt {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.containt > div {
+  flex: 1 1 280px;
+  max-width: 350px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  color: #000;
+}
+
+.containt h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #149c9e;
+}
+
+.containt p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.containt button {
+  padding: 8px 16px;
+  background: #149c9e;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.containt button:hover {
+  background: #0e7375;
+}
+
+/* ---------- TESTIMONIALS ---------- */
+.text-box-4 {
+  text-align: center;
+  margin: 60px 0 30px;
+}
+
+.text-box-4 h3 {
+  font-weight: 400;
+  color: gray;
+}
+
+.text-box-4 h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.boxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 0 20px 60px;
+}
+
+.box1 {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- VIDEO ---------- */
+.video1 {
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  object-fit: cover;
+  margin-bottom: 40px;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  background: #000;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+footer h2,
+footer h3 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.f1 p,
+.f3 p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.f2 i {
+  font-size: 22px;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.f2 i:hover {
+  color: #149c9e;
+}
+
+.f4 input {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.f4 button {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #149c9e;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.f4 button:hover {
+  background: #0e7375;
+}
+
+/* ---------- RESPONSIVE NAV MENU ---------- */
+@media screen and (max-width: 768px) {
+  .nav-2 li a {
+    display: none;
+  }
+
+  .nav-2 i {
+    display: block;
+  }
+}
+/* Mobile menu dropdown */
+.nav-2.open li a {
+  display: block;
+  background: white;
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
